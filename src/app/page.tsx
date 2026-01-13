@@ -41,7 +41,7 @@ export default function Home() {
         
         <ScrollFadeIn delay="delay-300">
           <section className="flex flex-col items-center space-y-6">
-            <h2 className="text-3xl md:text-4xl font-headline font-bold tracking-tight">Official Trailer</h2>
+            <h2 className="text-3xl md:text-4xl font-headline font-bold tracking-tight">DOOMSDAY CLOCK from MARVEL</h2>
             <div className="w-full max-w-4xl aspect-video rounded-lg overflow-hidden shadow-2xl shadow-primary/20 border border-border">
               <iframe
                 className="w-full h-full"
