@@ -2,8 +2,8 @@
 
 import { useState, useEffect } from 'react';
 
-// Target date: May 2, 2026 (Fantastic Four movie release)
-const COUNTDOWN_TARGET = new Date("2026-05-02T00:00:00");
+// Target date: Dec 18, 2026
+const COUNTDOWN_TARGET = new Date("2026-12-18T00:00:00");
 
 const TimeValue = ({ value, label }: { value: number, label: string }) => (
   <div className="flex flex-col items-center w-24">
